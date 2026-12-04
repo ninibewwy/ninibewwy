@@ -5,7 +5,7 @@
 
 
 
-### 🌱 about me
+### 🍓about me
 
 ```txt
 > she/her
@@ -39,9 +39,7 @@
 
 Still figuring things out, and that's okay.
 
-Thanks for stopping by!
-
-> *Carpe diem.*
+Thanks for stopping by!🍰
 
 <div align="center">
 
